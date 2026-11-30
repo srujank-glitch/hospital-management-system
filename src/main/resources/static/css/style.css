@@ -1,0 +1,81 @@
+/* General styling */
+body {
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Sidebar */
+.sidebar {
+    min-height: 100vh;
+    background-color: #173b63;
+    color: white;
+}
+
+.sidebar h4 {
+    padding: 25px 15px;
+    font-weight: 600;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    transition: background 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #285681;
+}
+
+/* Main content */
+.main-content {
+    padding: 30px;
+}
+
+.welcome {
+    color: #173b63;
+}
+
+/* Dashboard cards */
+.dashboard-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-card h2 {
+    color: #173b63;
+}
+
+/* Responsive layout */
+@media (max-width: 767px) {
+    .sidebar {
+        min-height: auto;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+
+    /* Patient Management */
+    section {
+        scroll-margin-top: 20px;
+    }
+
+    .form-label {
+        font-weight: 600;
+        color: #173b63;
+    }
+
+    .table th,
+    .table td {
+        vertical-align: middle;
+    }
+
+    .table-responsive {
+        overflow-x: auto;
+    }
+}
