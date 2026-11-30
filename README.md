@@ -167,4 +167,4 @@ Add your screenshots to a `screenshots/` folder and list them here:
 
 ## Author
 
-Your Name, Roll No., Batch
+Srujan K
