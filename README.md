@@ -200,7 +200,13 @@ Base URL: `http://localhost:8080/api/v1`
 **Srujan K**
 
 GitHub: [srujank-glitch](https://github.com/srujank-glitch)
+🌐 Live Demo
 
+**Live Application:** [Hospital Management System](https://hospital-management-system-production-431813e1.up.railway.app/)
+
+The application is deployed using Railway with a Spring Boot backend and MySQL database.
+
+> Note: The live application uses a separate Railway database. You can add and manage patient records directly through the deployed application.
 ---
 
 *Academic mini-project — Hospital Management System.*
