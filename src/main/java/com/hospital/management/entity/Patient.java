@@ -29,8 +29,8 @@ public class Patient {
     private String gender;
 
     @NotNull(message = "Admission date is required")
+    @PastOrPresent(message = "Admission date cannot be in the future")
     private LocalDate admissionDate;
-
     @NotBlank(message = "Ailment is required")
     @Size(max = 255, message = "Ailment cannot exceed 255 characters")
     @Column(length = 255)

@@ -110,45 +110,108 @@
 
                             <div class="row g-3">
 
+                                <!-- PATIENT NAME -->
                                 <div class="col-md-6">
-                                    <label class="form-label">Patient Name</label>
+                                    <label for="patientName" class="form-label">
+                                        Patient Name
+                                    </label>
+
                                     <input type="text" id="patientName" class="form-control"
-                                        placeholder="Enter patient name" maxlength="100" required>
+                                        placeholder="Enter patient name" maxlength="100" autocomplete="off" required>
                                 </div>
 
+                                <!-- AGE -->
                                 <div class="col-md-6">
-                                    <label class="form-label">Age</label>
+                                    <label for="age" class="form-label">
+                                        Age
+                                    </label>
+
                                     <input type="number" id="age" class="form-control" min="0" max="120"
                                         placeholder="Enter age" required>
                                 </div>
 
+                                <!-- GENDER RADIO BUTTONS -->
                                 <div class="col-md-6">
-                                    <label class="form-label">Gender</label>
-                                    <select id="gender" class="form-select" required>
 
-                                        <option value="">Select Gender</option>
-                                        <option value="Male">Male</option>
-                                        <option value="Female">Female</option>
+                                    <label class="form-label d-block">
+                                        Gender
+                                    </label>
+
+                                    <div class="d-flex flex-wrap gap-4 mt-2">
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="gender" id="genderMale"
+                                                value="Male" required>
+
+                                            <label class="form-check-label" for="genderMale">
+                                                Male
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="gender" id="genderFemale"
+                                                value="Female">
+
+                                            <label class="form-check-label" for="genderFemale">
+                                                Female
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="gender" id="genderOther"
+                                                value="Other">
+
+                                            <label class="form-check-label" for="genderOther">
+                                                Other
+                                            </label>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <!-- ADMISSION DATE -->
+                                <div class="col-md-6">
+                                    <label for="admissionDate" class="form-label">
+                                        Admission Date
+                                    </label>
+
+                                    <input type="date" id="admissionDate" class="form-control" required>
+                                </div>
+
+                                <!-- AILMENT DROPDOWN -->
+                                <div class="col-md-6">
+                                    <label for="ailment" class="form-label">
+                                        Ailment
+                                    </label>
+
+                                    <select id="ailment" class="form-select" required>
+
+                                        <option value="">Select Ailment</option>
+                                        <option value="Fever">Fever</option>
+                                        <option value="Cold">Cold</option>
+                                        <option value="Diabetes">Diabetes</option>
+                                        <option value="Hypertension">Hypertension</option>
+                                        <option value="Asthma">Asthma</option>
                                         <option value="Other">Other</option>
 
                                     </select>
                                 </div>
 
+                                <!-- ASSIGNED DOCTOR DROPDOWN -->
                                 <div class="col-md-6">
-                                    <label class="form-label">Admission Date</label>
-                                    <input type="date" id="admissionDate" class="form-control" required>
-                                </div>
+                                    <label for="assignedDoctor" class="form-label">
+                                        Assigned Doctor
+                                    </label>
 
-                                <div class="col-md-6">
-                                    <label class="form-label">Ailment</label>
-                                    <input type="text" id="ailment" class="form-control" placeholder="Enter ailment"
-                                        maxlength="255" required>
-                                </div>
+                                    <select id="assignedDoctor" class="form-select" required>
 
-                                <div class="col-md-6">
-                                    <label class="form-label">Assigned Doctor</label>
-                                    <input type="text" id="assignedDoctor" class="form-control"
-                                        placeholder="Enter doctor name" maxlength="100" required>
+                                        <option value="">Select Doctor</option>
+                                        <option value="Dr. Kumar">Dr. Kumar</option>
+                                        <option value="Dr. Priya">Dr. Priya</option>
+                                        <option value="Dr. Arun">Dr. Arun</option>
+                                        <option value="Dr. Rahul">Dr. Rahul</option>
+
+                                    </select>
                                 </div>
 
                             </div>
@@ -181,7 +244,6 @@
                             <table class="table table-striped table-hover align-middle">
 
                                 <thead class="table-dark">
-
                                     <tr>
                                         <th>ID</th>
                                         <th>Patient Name</th>
@@ -192,17 +254,14 @@
                                         <th>Assigned Doctor</th>
                                         <th>Actions</th>
                                     </tr>
-
                                 </thead>
 
                                 <tbody id="patientTableBody">
-
                                     <tr>
                                         <td colspan="8" class="text-center">
                                             Loading patient records...
                                         </td>
                                     </tr>
-
                                 </tbody>
 
                             </table>
@@ -228,12 +287,18 @@
                         <div class="row g-3 align-items-end">
 
                             <div class="col-md-4">
-                                <label class="form-label">Start Date</label>
+                                <label for="startDate" class="form-label">
+                                    Start Date
+                                </label>
+
                                 <input type="date" id="startDate" class="form-control">
                             </div>
 
                             <div class="col-md-4">
-                                <label class="form-label">End Date</label>
+                                <label for="endDate" class="form-label">
+                                    End Date
+                                </label>
+
                                 <input type="date" id="endDate" class="form-control">
                             </div>
 
@@ -246,13 +311,16 @@
                         </div>
 
                         <div class="table-responsive mt-4">
+
                             <table class="table table-striped">
+
                                 <thead class="table-dark">
                                     <tr>
                                         <th>Admission Date</th>
                                         <th>Total Patients</th>
                                     </tr>
                                 </thead>
+
                                 <tbody id="admissionReportBody">
                                     <tr>
                                         <td colspan="2" class="text-center">
@@ -260,7 +328,9 @@
                                         </td>
                                     </tr>
                                 </tbody>
+
                             </table>
+
                         </div>
 
                     </div>
@@ -282,7 +352,10 @@
                         <div class="row g-3 align-items-end">
 
                             <div class="col-md-8">
-                                <label class="form-label">Ailment Keyword</label>
+                                <label for="ailmentFilter" class="form-label">
+                                    Ailment Keyword
+                                </label>
+
                                 <input type="text" id="ailmentFilter" class="form-control"
                                     placeholder="Enter ailment keyword">
                             </div>
@@ -296,13 +369,16 @@
                         </div>
 
                         <div class="table-responsive mt-4">
+
                             <table class="table table-striped">
+
                                 <thead class="table-dark">
                                     <tr>
                                         <th>Ailment</th>
                                         <th>Total Patients</th>
                                     </tr>
                                 </thead>
+
                                 <tbody id="ailmentReportBody">
                                     <tr>
                                         <td colspan="2" class="text-center">
@@ -310,7 +386,9 @@
                                         </td>
                                     </tr>
                                 </tbody>
+
                             </table>
+
                         </div>
 
                     </div>
@@ -332,7 +410,10 @@
                         <div class="row g-3 align-items-end">
 
                             <div class="col-md-8">
-                                <label class="form-label">Doctor Name</label>
+                                <label for="doctorFilter" class="form-label">
+                                    Doctor Name
+                                </label>
+
                                 <input type="text" id="doctorFilter" class="form-control"
                                     placeholder="Enter doctor name">
                             </div>
@@ -346,13 +427,16 @@
                         </div>
 
                         <div class="table-responsive mt-4">
+
                             <table class="table table-striped">
+
                                 <thead class="table-dark">
                                     <tr>
                                         <th>Assigned Doctor</th>
                                         <th>Total Patients</th>
                                     </tr>
                                 </thead>
+
                                 <tbody id="doctorReportBody">
                                     <tr>
                                         <td colspan="2" class="text-center">
@@ -360,12 +444,15 @@
                                         </td>
                                     </tr>
                                 </tbody>
+
                             </table>
+
                         </div>
 
                     </div>
 
                 </section>
+
 
                 <!-- FOOTER -->
                 <footer class="text-center text-secondary mt-5 mb-3">
@@ -378,8 +465,7 @@
     </div>
 
     <!-- Bootstrap 5 JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
-    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
     <!-- Custom JavaScript -->
     <script src="/js/app.js"></script>
